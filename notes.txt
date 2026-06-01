@@ -1,1 +1,7 @@
 "Изучаю ИИ" 
+Learning Git!
+Today I learned:
+- git add
+- git commit
+- git push
+- GitHub

@@ -1,20 +1,12 @@
 <!DOCTYPE html>
-
 <html>
-
 <head>
-
-&#x20;   <title>Мой первый сайт</title>
-
+    <title>Мой первый сайт</title>
 </head>
-
 <body>
-
-&#x20;   <h1>Привет мир!</h1>
-
-&#x20;   <p>Мой первый проект на GitHub</p>
-
+    <h1>Привет мир!</h1>
+    <p>Мой первый проект на GitHub</p>
+    <p>Я учу Git и GitHub!</p>
+    <p>Сегодня я сделал свой первый push!</p>
 </body>
-
 </html>
-
